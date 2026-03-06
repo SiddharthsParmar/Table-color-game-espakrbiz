@@ -1,0 +1,75 @@
+h1{
+    color: #7bb9ff;
+}
+.game-container{
+    height: 600px;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(119, 119, 119);
+    padding: 50px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(111, 49, 255);
+    padding-bottom: 2px;
+    padding-top: 2px;
+    padding-left: 2px;
+}
+#game-state{
+    margin:10px;
+    height: 20px;
+    width: 50px;
+    background: #ffffff;
+    padding: 5px 10px;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+
+}
+body{
+    background: #ffdb39;
+}
+
+#game-state-score{
+    margin:10px;
+    height: 20px;
+    width: 50px;
+    background: #ffffff;
+    padding: 5px 10px;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+
+}
+.game-state-timer{
+    margin:10px;
+    height: 20px;
+    width: 50px;
+    background: #ffffff;
+    padding: 5px 10px;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+
+}
+#game-state-pause{
+    margin:10px;
+    height: 20px;
+    width: 50px;
+    background: #ffffff;
+    padding: 5px 10px;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+
+}
+#table{
+    padding: 2px;
+    border-radius: 5px;
+    background: #d1d1d1;
+    scale: 1.2;
+}
+#td{
+    border-radius: 5px;
+
+}
